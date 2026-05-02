@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Snake</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="game-shell" aria-labelledby="game-title">
+      <section class="header">
+        <div>
+          <p class="eyebrow">Classic arcade</p>
+          <h1 id="game-title">Snake</h1>
+        </div>
+        <div class="scores" aria-label="Scoreboard">
+          <div>
+            <span>Score</span>
+            <strong id="score">0</strong>
+          </div>
+          <div>
+            <span>High</span>
+            <strong id="highScore">0</strong>
+          </div>
+        </div>
+      </section>
+
+      <section class="play-area" aria-label="Snake game">
+        <canvas id="gameCanvas" width="480" height="480" aria-label="Snake game board"></canvas>
+        <div id="overlay" class="overlay">
+          <h2 id="overlayTitle">Ready?</h2>
+          <p id="overlayText">Press Start, Space, or Enter to play.</p>
+        </div>
+      </section>
+
+      <section class="controls" aria-label="Game controls">
+        <button id="startPauseButton" type="button">Start</button>
+        <button id="restartButton" type="button">Restart</button>
+      </section>
+
+      <p class="hint">Move with arrow keys or WASD. Press Space or Enter to start or pause.</p>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
